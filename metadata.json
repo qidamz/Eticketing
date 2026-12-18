@@ -1,0 +1,6 @@
+{
+  "name": "NEXORA 3D BOOKING",
+  "description": "Immersive 3D multi-service booking platform for luxury hotels, stadium arenas, and high-speed rail powered by Three.js, React Three Fiber, and Google Apps Script + Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
